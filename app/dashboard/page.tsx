@@ -56,8 +56,10 @@ const quickLinks = [
 export default function Dashboard() {
   const [exams, setExams] = useState<Exam[]>([]);
   const [results, setResults] = useState<QuizResult[]>([]);
-  const user= getLocalUser(); 
+  // Read browser storage after mount so server and client render the same first frame.
+  const [userName, setUserName] = useState("");
   useEffect(() => {
+    setUserName(getLocalUser()?.name ?? "");
     setExams(getExams());
     setResults(getQuizResults());
   }, []);
@@ -104,7 +106,7 @@ const { current: streak, best } = useMemo(() => getStreaks(counts), [counts])
     <AppShell title="Dashboard" description="Make every study session count.">
       <SectionHeading
         eyebrow="Your study space"
-        title={`Welcome back, ${user?.name || "there"}!`}
+        title={`Welcome back, ${userName || "there"}!`}
         description="Here's your study snapshot."
       />
       
@@ -134,10 +136,11 @@ const { current: streak, best } = useMemo(() => getStreaks(counts), [counts])
           color="sky"
         />
       </div>
-      <div className="mt-8 grid gap-6 xl:grid-cols-[1.35fr_0.65fr]">
-        <div className="mt-8"><StudyHeatmap counts={counts} /></div>
+      {/* grid-cols-1 = minmax(0,1fr), so wide children (the heatmap) scroll instead of stretching the page at 360px */}
+      <div className="mt-8 grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1.35fr)_minmax(0,0.65fr)]">
+        <div className="min-w-0"><StudyHeatmap counts={counts} /></div>
         <PdfUpload />
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div className="rounded-2xl border border-border bg-surface p-6 shadow-sm">
           <div className="flex items-center justify-between">
             <div>
               <h2 className="font-extrabold text-slate-950">Upcoming exams</h2>
@@ -147,7 +150,7 @@ const { current: streak, best } = useMemo(() => getStreaks(counts), [counts])
             </div>
             <Link
               href="/planner"
-              className="text-sm font-bold text-violet-600 hover:text-violet-700"
+              className="text-sm font-bold text-brand-600 hover:text-brand-text"
             >
               View planner <ArrowUpRight className="ml-1 inline size-4" />
             </Link>
@@ -160,7 +163,7 @@ const { current: streak, best } = useMemo(() => getStreaks(counts), [counts])
                   className="flex items-center gap-4 rounded-xl border border-slate-100 p-4 transition hover:border-violet-100 hover:bg-violet-50/30"
                 >
                   <div
-                    className={`grid size-11 place-items-center rounded-xl ${index === 0 ? "bg-orange-50 text-orange-500" : "bg-violet-50 text-violet-600"}`}
+                    className={`grid size-11 place-items-center rounded-xl ${index === 0 ? "bg-accent-300 text-accent-600" : "bg-brand-50 text-brand-text"}`}
                   >
                     <FileText className="size-5" />
                   </div>
@@ -262,13 +265,13 @@ function Stat({
   color: string;
 }) {
   const colors: Record<string, string> = {
-    orange: "bg-orange-50 text-orange-500",
-    violet: "bg-violet-50 text-violet-600",
-    emerald: "bg-emerald-50 text-emerald-600",
-    sky: "bg-sky-50 text-sky-500",
+    orange: "bg-accent-300 text-accent-600",
+    violet: "bg-brand-50 text-brand-text",
+    emerald: "bg-success-bg text-success",
+    sky: "bg-info-bg text-info",
   };
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+    <div className="rounded-2xl border border-border bg-surface p-5 shadow-sm">
       <div className="flex items-center gap-3">
         <span
           className={`grid size-9 place-items-center rounded-xl ${colors[color]}`}

@@ -75,7 +75,7 @@ export function PdfUpload() {
   }
 
   return (
-    <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+    <section className="rounded-2xl border border-border bg-surface p-6 shadow-sm">
       <div className="flex items-start justify-between gap-4">
         <div>
           <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-violet-600">
@@ -84,7 +84,7 @@ export function PdfUpload() {
           <h2 className="mt-2 text-xl font-extrabold text-slate-950">
             Upload your notes
           </h2>
-          <p className="mt-1 text-sm text-slate-500">
+          <p className="mt-1 text-sm text-text-2">
             Saved in this browser. Upload once, use everywhere.
           </p>
         </div>
@@ -97,7 +97,7 @@ export function PdfUpload() {
         type="button"
         onClick={() => inputRef.current?.click()}
         disabled={busy}
-        className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl border-2 border-dashed border-violet-200 bg-violet-50/50 px-4 py-6 text-sm font-bold text-violet-700 hover:border-violet-400 disabled:opacity-60"
+        className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl border-2 border-dashed border-violet-200 bg-brand-50 px-4 py-6 text-sm font-bold text-violet-700 hover:border-violet-400 disabled:opacity-60"
       >
         {busy ? (
           <Loader2 className="size-4 animate-spin" />
@@ -137,7 +137,7 @@ export function PdfUpload() {
             <button
               onClick={() => void remove(d.id)}
               aria-label={`Delete ${d.name}`}
-              className="text-slate-300 hover:text-rose-500"
+              className="text-text-3 hover:text-danger"
             >
               <Trash2 className="size-4" />
             </button>

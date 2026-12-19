@@ -5,7 +5,7 @@ import { dayKey, type DayCounts } from "@/lib/streak"
 
 const WEEKS = 20
 // Full class names written out so Tailwind can see them
-const LEVELS = ["bg-slate-100", "bg-violet-200", "bg-violet-400", "bg-violet-600"]
+const LEVELS = ["bg-surface-2", "bg-brand-200", "bg-brand-400", "bg-brand-600"]
 const levelFor = (n: number) => (n === 0 ? 0 : n === 1 ? 1 : n <= 3 ? 2 : 3)
 
 export function StudyHeatmap({ counts }: { counts: DayCounts }) {
@@ -41,7 +41,7 @@ export function StudyHeatmap({ counts }: { counts: DayCounts }) {
   const todayKey = dayKey(new Date())
 
   return (
-    <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+    <section className="rounded-2xl border border-border bg-surface p-6 shadow-sm">
       <div className="flex flex-wrap items-end justify-between gap-2">
         <div>
           <h2 className="font-extrabold text-slate-950">Study activity</h2>
@@ -73,7 +73,7 @@ export function StudyHeatmap({ counts }: { counts: DayCounts }) {
                     <div
                       key={key}
                       title={`${n} ${n === 1 ? "quiz" : "quizzes"} on ${date.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })}`}
-                      className={`size-3 rounded-sm ${LEVELS[levelFor(n)]} ${key === todayKey ? "ring-1 ring-violet-500" : ""}`}
+                      className={`size-3 rounded-sm ${LEVELS[levelFor(n)]} ${key === todayKey ? "ring-1 ring-brand-500" : ""}`}
                     />
                   )
                 })}

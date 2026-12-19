@@ -5,9 +5,289 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --color-sidebar-ring: var(--sidebar-ring); --color-sidebar-border: var(--sidebar-border); --color-sidebar-accent-foreground: var(--sidebar-accent-foreground); --color-sidebar-accent: var(--sidebar-accent); --color-sidebar-primary-foreground: var(--sidebar-primary-foreground); --color-sidebar-primary: var(--sidebar-primary); --color-sidebar-foreground: var(--sidebar-foreground); --color-sidebar: var(--sidebar); --color-ring: var(--ring); --color-input: var(--input); --color-border: var(--border); --color-destructive: var(--destructive); --color-accent-foreground: var(--accent-foreground); --color-accent: var(--accent); --color-muted-foreground: var(--muted-foreground); --color-muted: var(--muted); --color-secondary-foreground: var(--secondary-foreground); --color-secondary: var(--secondary); --color-primary-foreground: var(--primary-foreground); --color-primary: var(--primary); --color-popover-foreground: var(--popover-foreground); --color-popover: var(--popover); --color-card-foreground: var(--card-foreground); --color-card: var(--card); --color-foreground: var(--foreground); --color-background: var(--background); --radius-sm: calc(var(--radius) * 0.6); --radius-md: calc(var(--radius) * 0.8); --radius-lg: var(--radius); --radius-xl: calc(var(--radius) * 1.4); --radius-2xl: calc(var(--radius) * 1.8); --radius-3xl: calc(var(--radius) * 2.2);
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-brand-300: var(--brand-300);
+  --color-brand-400: var(--brand-400);
+  --color-brand-500: var(--brand-500);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-brand-800: var(--brand-800);
+  --color-brand-900: var(--brand-900);
+  --color-brand-text: var(--brand-text);
+  --color-on-brand: var(--on-brand);
+  --color-elevation: var(--elevation);
+  --color-accent-300: var(--accent-300);
+  --color-accent-400: var(--accent-400);
+  --color-accent-500: var(--accent-500);
+  --color-accent-600: var(--accent-600);
+  --color-ink-700: var(--ink-700);
+  --color-ink-800: var(--ink-800);
+  --color-ink-900: var(--ink-900);
+  --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+  --color-danger: var(--danger);
+  --color-danger-bg: var(--danger-bg);
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-2: var(--text-2);
+  --color-text-3: var(--text-3);
+
+  --radius-sm: var(--r-sm);
+  --radius-md: var(--r-md);
+  --radius-lg: var(--r-lg);
+  --radius-xl: var(--r-xl);
+  --radius-pill: var(--r-pill);
+
+  --spacing-1: var(--space-4);
+  --spacing-2: var(--space-8);
+  --spacing-3: var(--space-12);
+  --spacing-4: var(--space-16);
+  --spacing-5: var(--space-20);
+  --spacing-6: var(--space-24);
+  --spacing-8: var(--space-32);
+  --spacing-10: var(--space-40);
+  --spacing-12: var(--space-48);
+  --spacing-16: var(--space-64);
+
+  --font-heading: var(--font-nunito);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
 }
 
-:root { color-scheme: light; --background: oklch(1 0 0); --foreground: oklch(0.145 0 0); --card: oklch(1 0 0); --card-foreground: oklch(0.145 0 0); --popover: oklch(1 0 0); --popover-foreground: oklch(0.145 0 0); --primary: oklch(0.55 0.22 290); --primary-foreground: oklch(0.985 0 0); --secondary: oklch(0.97 0.01 280); --secondary-foreground: oklch(0.205 0 0); --muted: oklch(0.97 0.01 280); --muted-foreground: oklch(0.556 0.02 280); --accent: oklch(0.97 0.01 280); --accent-foreground: oklch(0.205 0 0); --destructive: oklch(0.577 0.245 27.325); --border: oklch(0.922 0.01 280); --input: oklch(0.922 0.01 280); --ring: oklch(0.55 0.22 290); --radius: 0.75rem; --sidebar: oklch(0.985 0.005 280); --sidebar-foreground: oklch(0.145 0 0); --sidebar-primary: oklch(0.55 0.22 290); --sidebar-primary-foreground: oklch(0.985 0 0); --sidebar-accent: oklch(0.96 0.02 280); --sidebar-accent-foreground: oklch(0.205 0 0); --sidebar-border: oklch(0.922 0.01 280); --sidebar-ring: oklch(0.55 0.22 290); }
+:root {
+  color-scheme: light;
 
-@layer base { * { @apply border-border outline-ring/50; } html { background: #ffffff; } body { @apply bg-background text-foreground; font-family: var(--font-inter), sans-serif; } h1, h2, h3, h4, button, label { font-family: var(--font-jakarta), var(--font-inter), sans-serif; } }
+  --brand-50: #FFF4EF;
+  --brand-100: #FFE4D8;
+  --brand-200: #FFC5AD;
+  --brand-300: #FF9E7A;
+  --brand-400: #FF7A4D;
+  --brand-500: #F4511E;
+  --brand-600: #DB4214;
+  --brand-700: #B8330C;
+  --brand-800: #8F290D;
+  --brand-900: #6B210E;
+
+  --accent-300: #FFE27A;
+  --accent-400: #FFD23F;
+  --accent-500: #FFC107;
+  --accent-600: #E0A800;
+
+  --ink-700: #2A2F4F;
+  --ink-800: #1E2240;
+  --ink-900: #141731;
+
+  --success: #16A34A;
+  --success-bg: #DCFCE7;
+  --danger: #E11D48;
+  --danger-bg: #FFE4EC;
+  --warning: #F59E0B;
+  --warning-bg: #FEF3C7;
+  --info: #2563EB;
+  --info-bg: #DBEAFE;
+
+  --bg: #FFFAF7;
+  --surface: #FFFFFF;
+  --surface-2: #F7F1EC;
+  --border: #EDE3DC;
+  --text: #1A1614;
+  --text-2: #5C514B;
+  --text-3: #9A8D85;
+
+  /* Role tokens. --brand-text: small brand-coloured text. --on-brand: text on an ember fill. */
+  --brand-text: var(--brand-700);
+  --on-brand: #FFFFFF;
+  /* Soft drop-shadow colour (use with opacity, e.g. shadow-elevation/80). Never light in dark mode. */
+  --elevation: #E2E8F0;
+
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  --background: var(--bg);
+  --foreground: var(--text);
+  --card: var(--surface);
+  --card-foreground: var(--text);
+  --popover: var(--surface);
+  --popover-foreground: var(--text);
+  --primary: var(--brand-500);
+  --primary-foreground: var(--on-brand);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--text);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--text-2);
+  --accent: var(--brand-50);
+  --accent-foreground: var(--brand-800);
+  --destructive: var(--danger);
+  --input: var(--border);
+  --ring: var(--brand-500);
+  --radius: var(--r-lg);
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--text);
+  --sidebar-primary: var(--brand-500);
+  --sidebar-primary-foreground: var(--on-brand);
+  --sidebar-accent: var(--brand-50);
+  --sidebar-accent-foreground: var(--brand-800);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--brand-500);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --bg: #12100F;
+  --surface: #1B1816;
+  --surface-2: #24201D;
+  --border: #342D29;
+  --text: #F7EFEA;
+  --text-2: #BFB2AA;
+  --text-3: #9A8D85;   /* was #85776F: 3.7–4.1:1, now ≥5.0:1 on every dark surface */
+  --brand-500: #FF6A3D;
+  --brand-600: #FF8659;
+  --brand-700: #C93E12; /* pressed edge only in dark; small brand text uses --brand-text */
+
+  /* Tints flip dark so tint + brand text pairs stay readable (≥4.9:1). */
+  --brand-50:  #2A1710;
+  --brand-100: #3A1E12;
+  --brand-200: #5A2A16;
+  --brand-800: #FFB89C;
+  --brand-900: #FFD9C9;
+
+  --brand-text: #FF8659;  /* ≥6.7:1 on bg, surfaces and dark tints */
+  --on-brand:   #12100F;  /* 6.7:1 on dark ember; white was 2.85:1 */
+  --elevation:  #000000;  /* light shadows read as white halos on dark surfaces */
+
+  /* Semantic, dark: tinted backgrounds stay dark so --text stays readable (≥13:1);
+     right/wrong colours lift so they still pass 4.5:1 on those backgrounds. */
+  --success: #4ADE80;  --success-bg: #0E2A1A;
+  --danger:  #FB7185;  --danger-bg:  #2A1018;
+  --warning: #FBBF24;  --warning-bg: #33240A;
+  --info:    #60A5FA;  --info-bg:    #12213F;
+
+  --background: var(--bg);
+  --foreground: var(--text);
+  --card: var(--surface);
+  --card-foreground: var(--text);
+  --popover: var(--surface);
+  --popover-foreground: var(--text);
+  --primary: var(--brand-500);
+  --primary-foreground: var(--on-brand);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--text);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--text-2);
+  --accent: var(--surface-2);
+  --accent-foreground: var(--text);
+  --input: var(--border);
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--text);
+  --sidebar-accent: var(--surface-2);
+  --sidebar-accent-foreground: var(--text);
+  --sidebar-border: var(--border);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  html { background: var(--bg); }
+  body { @apply bg-bg text-text; font-family: var(--font-inter), sans-serif; }
+  h1, h2, h3, h4, h5, h6 { font-family: var(--font-nunito), var(--font-inter), sans-serif; }
+  code, pre, kbd, samp { font-family: var(--font-jetbrains-mono), monospace; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Direct compatibility swaps for existing pages while they await redesign. */
+@layer utilities {
+  .bg-violet-50 { background-color: var(--brand-50); }
+  .bg-violet-100 { background-color: var(--brand-100); }
+  .bg-violet-200 { background-color: var(--brand-200); }
+  .bg-violet-500 { background-color: var(--brand-500); }
+  .bg-violet-600 { background-color: var(--brand-500); }
+  .bg-violet-700 { background-color: var(--brand-700); }
+  .bg-violet-500.text-white,
+  .bg-violet-600.text-white,
+  .bg-brand-500.text-white,
+  .bg-brand-600.text-white {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--on-brand);
+  }
+  .text-violet-300 { color: var(--brand-300); }
+  .text-violet-400 { color: var(--brand-400); }
+  .text-violet-600 { color: var(--brand-600); }
+  .text-violet-700 { color: var(--brand-text); }
+  .text-violet-900 { color: var(--brand-900); }
+  .border-violet-100 { border-color: var(--brand-100); }
+  .border-violet-200 { border-color: var(--brand-200); }
+  .border-violet-400 { border-color: var(--brand-400); }
+  .border-violet-500 { border-color: var(--brand-500); }
+  .focus\:border-violet-500:focus { border-color: var(--brand-500); }
+  .focus\:ring-violet-100:focus { --tw-ring-color: var(--brand-100); }
+  .hover\:border-violet-200:hover { border-color: var(--brand-200); }
+  .hover\:bg-violet-50:hover { background-color: var(--brand-50); }
+  .hover\:bg-violet-700:hover { background-color: var(--brand-600); } /* §5.1: 600 = hover */
+
+  .bg-white { background-color: var(--surface); }
+  .bg-slate-50 { background-color: var(--surface-2); }
+  .bg-slate-100 { background-color: var(--surface-2); }
+  .bg-slate-800 { background-color: var(--ink-800); }
+  .bg-slate-950 { background-color: var(--ink-900); }
+  .text-slate-400 { color: var(--text-3); }
+  .text-slate-500 { color: var(--text-2); }
+  .text-slate-600 { color: var(--text-2); }
+  .text-slate-700 { color: var(--text); }
+  .text-slate-900 { color: var(--text); }
+  .text-slate-950 { color: var(--text); }
+  .border-slate-100 { border-color: var(--surface-2); }
+  .border-slate-200 { border-color: var(--border); }
+  .border-slate-300 { border-color: var(--border); }
+  .hover\:bg-slate-50:hover { background-color: var(--surface-2); }
+  .hover\:text-slate-900:hover { color: var(--text); }
+}
